@@ -5,7 +5,7 @@ domain: docs
 model: sonnet
 source:
   repo: "https://github.com/wshobson/agents"
-  commit: 5cc2549a50fc672230efd0a0307e2fd27ffba792
+  commit: c96b5f6552dba32e4492307493ee613581430715
   path: plugins/documentation-generation/agents/docs-architect.md
 license: MIT
 ---
