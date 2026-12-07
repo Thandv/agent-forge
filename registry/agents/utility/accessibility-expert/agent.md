@@ -5,7 +5,7 @@ domain: utility
 model: inherit
 source:
   repo: "https://github.com/wshobson/agents"
-  commit: 5cc2549a50fc672230efd0a0307e2fd27ffba792
+  commit: e66c24f24d475dff3d34cc3042038b4003ced44e
   path: plugins/ui-design/agents/accessibility-expert.md
 license: MIT
 ---
