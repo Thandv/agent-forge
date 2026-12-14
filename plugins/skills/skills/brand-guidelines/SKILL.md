@@ -4,7 +4,7 @@ description: "Applies Anthropic's official brand colors and typography to any so
 license: Apache-2.0
 source:
   repo: "https://github.com/anthropics/skills"
-  commit: 9d2f1ae187231d8199c64b5b762e1bdf2244733d
+  commit: c82f95bc9d46711013adb11f692bcd915f559ce0
   path: skills/brand-guidelines
 ---
 
