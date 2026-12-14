@@ -5,7 +5,7 @@ domain: review
 model: opus
 source:
   repo: "https://github.com/wshobson/agents"
-  commit: 5cc2549a50fc672230efd0a0307e2fd27ffba792
+  commit: ec7a90c03fcb6a453bf79e14de611b23d04c1c53
   path: plugins/comprehensive-review/agents/architect-review.md
 license: MIT
 ---
