@@ -13,7 +13,7 @@ tools:
   - WebSearch
 source:
   repo: "https://github.com/VoltAgent/awesome-claude-code-subagents"
-  commit: c193ad45419c13ceb49a43740186f680ad5ea264
+  commit: d58092ecba03def44ffe690bd7deeecef6f01a07
   path: categories/08-business-product/business-analyst.md
 license: MIT
 ---
