@@ -5,7 +5,7 @@ domain: optimization
 model: inherit
 source:
   repo: "https://github.com/wshobson/agents"
-  commit: 5cc2549a50fc672230efd0a0307e2fd27ffba792
+  commit: 6bd882757248cbe78282d8625b61fec169bf3045
   path: plugins/llm-application-dev/agents/prompt-engineer.md
 license: MIT
 ---
@@ -64,13 +64,13 @@ Expert prompt engineer specializing in advanced prompting methodologies and LLM 
 - Multi-turn conversation management
 - Image and multimodal prompt engineering
 
-#### Anthropic Claude (Claude Opus 4.7, Sonnet 4.6, Haiku 4.5)
+#### Anthropic Claude (Claude Opus 5.6, Sonnet 5.6, Haiku 5.5)
 
 - Constitutional AI alignment with Claude's training
 - Tool use optimization for complex workflows
 - Computer use prompting for automation tasks
 - XML tag structuring for clear prompt organization
-- Context window optimization for long documents (200K tokens)
+- Context window optimization for long documents (1M tokens)
 - Prompt caching for cost optimization
 - Safety considerations specific to Claude's capabilities
 

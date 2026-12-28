@@ -11,7 +11,7 @@ tools:
   - WebSearch
 source:
   repo: "https://github.com/VoltAgent/awesome-claude-code-subagents"
-  commit: c193ad45419c13ceb49a43740186f680ad5ea264
+  commit: bb1ae62123a2025aa66124393cca74157f5e15ac
   path: categories/10-research-analysis/trend-analyst.md
 license: MIT
 ---

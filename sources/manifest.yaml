@@ -18,7 +18,7 @@
 sources:
   - id: wshobson-agents
     repo: https://github.com/wshobson/agents
-    commit: 5cc2549a50fc672230efd0a0307e2fd27ffba792
+    commit: 6bd882757248cbe78282d8625b61fec169bf3045
     license: MIT
     kind: agents
     mode: vendor
@@ -136,7 +136,7 @@ sources:
 
   - id: anthropics-skills
     repo: https://github.com/anthropics/skills
-    commit: 9d2f1ae187231d8199c64b5b762e1bdf2244733d
+    commit: 719bc4d770751e89b8937629f83a2f87bcdef070
     kind: skills
     mode: auto                 # license + scan decide vendor vs reference per skill
     skills_dir: skills
@@ -163,7 +163,7 @@ sources:
 
   - id: furai-subagents
     repo: https://github.com/0xfurai/claude-code-subagents
-    commit: 9236d10702cdbba37eaa34515f1e1dbff8452506
+    commit: f321bc678f98aa925cde810c5b3db88089af4005
     license: MIT
     kind: agents
     mode: vendor
@@ -189,7 +189,7 @@ sources:
 
   - id: voltagent-subagents
     repo: https://github.com/VoltAgent/awesome-claude-code-subagents
-    commit: c193ad45419c13ceb49a43740186f680ad5ea264
+    commit: bb1ae62123a2025aa66124393cca74157f5e15ac
     license: MIT
     kind: agents
     mode: vendor
@@ -231,7 +231,7 @@ sources:
 
   - id: superpowers-skills
     repo: https://github.com/obra/superpowers
-    commit: d884ae04edebef577e82ff7c4e143debd0bbec99
+    commit: 522986dabe61efd8bee711a6ffe30df679cf6195
     license: MIT
     kind: skills
     mode: auto                 # license inherits source (MIT); scan still gates
