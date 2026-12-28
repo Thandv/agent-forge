@@ -4,7 +4,7 @@ description: Suite of tools for creating elaborate, multi-component claude.ai HT
 license: Apache-2.0
 source:
   repo: "https://github.com/anthropics/skills"
-  commit: 9d2f1ae187231d8199c64b5b762e1bdf2244733d
+  commit: 719bc4d770751e89b8937629f83a2f87bcdef070
   path: skills/web-artifacts-builder
 ---
 

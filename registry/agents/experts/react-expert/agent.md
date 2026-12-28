@@ -5,7 +5,7 @@ domain: experts
 model: inherit
 source:
   repo: "https://github.com/0xfurai/claude-code-subagents"
-  commit: 9236d10702cdbba37eaa34515f1e1dbff8452506
+  commit: f321bc678f98aa925cde810c5b3db88089af4005
   path: agents/react-expert.md
 license: MIT
 ---
